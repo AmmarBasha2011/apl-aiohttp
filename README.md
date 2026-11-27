@@ -737,4 +737,6 @@ pip install aiohttp aiohttp.abc aiohttp.base_protocol aiohttp.client aiohttp.cli
 
 ## الرخصة
 
-PSF-2.0. المكتبة دي مكتوبة لـ APL، وAPL نفسها مبنية على Python ومرخّصة بنفس رخصة Python.
+كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
+
+المكتبة بتستدعي aiohttp، aiohttp.abc، aiohttp.base_protocol، aiohttp.client، aiohttp.client_exceptions، aiohttp.client_middleware_digest_auth، aiohttp.client_middlewares، aiohttp.client_proto، aiohttp.client_reqrep، aiohttp.client_ws، aiohttp.compression_utils، aiohttp.connector، aiohttp.cookiejar، aiohttp.formdata، aiohttp.hdrs، aiohttp.helpers، aiohttp.http، aiohttp.http_exceptions، aiohttp.http_parser، aiohttp.http_websocket، aiohttp.http_writer، aiohttp.log، aiohttp.multipart، aiohttp.payload، aiohttp.payload_streamer، aiohttp.resolver، aiohttp.streams، aiohttp.tcp_helpers، aiohttp.test_utils، aiohttp.tracing، aiohttp.typedefs، aiohttp.web، aiohttp.web_app، aiohttp.web_exceptions، aiohttp.web_fileresponse، aiohttp.web_log، aiohttp.web_middlewares، aiohttp.web_protocol، aiohttp.web_request، aiohttp.web_response، aiohttp.web_routedef، aiohttp.web_runner، aiohttp.web_server، aiohttp.web_urldispatcher، aiohttp.web_ws، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
