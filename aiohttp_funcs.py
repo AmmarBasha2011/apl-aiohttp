@@ -771,7 +771,7 @@ AIOH_CONSTS = {
     "SSL_أخطاء": "aiohttp.client_exceptions.ssl_errors",
     "SSL_اسمح_أنواع": "aiohttp.client_reqrep.SSL_ALLOWED_TYPES",
     "SSL_خطأ_أسس": "aiohttp.client_exceptions.ssl_error_bases",
-    "TE": "aiohttp.hdrs.TE",
+    "رمز_TE": "aiohttp.hdrs.TE",
     "WS_إغلاق_رسالة": "aiohttp.client_ws.WS_CLOSING_MESSAGE",
     "WS_إغلاق_شيفرة_ذاهب_بعيد": "aiohttp.WSCloseCode.GOING_AWAY",
     "WS_إغلاق_شيفرة_رسالة_أكثر_من_كبير": "aiohttp.WSCloseCode.MESSAGE_TOO_BIG",
