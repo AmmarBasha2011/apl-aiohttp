@@ -1,18 +1,19 @@
 {
-  "name": "aiohttp",
-  "version": "1.0.0",
-  "title": "مكتبة aiohttp للغة APL",
-  "description": "كلمات عربية للغة APL تلف aiohttp.",
-  "entry": "aiohttp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aiohttp"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aiohttp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aiohttp"
+ "name": "aiohttp",
+ "version": "1.0.0",
+ "title": "مكتبة aiohttp للغة APL",
+ "description": "كلمات عربية للغة APL تلف aiohttp.",
+ "entry": "aiohttp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aiohttp"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aiohttp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aiohttp",
+ "package": "aiohttp"
 }
